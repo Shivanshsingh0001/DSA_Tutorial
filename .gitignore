@@ -1,0 +1,10 @@
+# Ignore Compiled C++ files
+*.exe
+*.o
+*.out
+
+# Ignore Compiled Java files
+*.class
+
+# Ignore VS Code settings
+.vscode/
